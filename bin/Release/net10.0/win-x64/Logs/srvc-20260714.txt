@@ -1,0 +1,8 @@
+2026-07-14 00:00:00.226 +01:00 [INF] Last run was at "2026-07-13T16:26:53.3713188Z"
+2026-07-14 00:00:00.237 +01:00 [INF] Checking Database...
+2026-07-14 00:00:00.248 +01:00 [INF] Found 8 records
+2026-07-14 00:00:00.248 +01:00 [INF] Checking Talent HR Employee List...
+2026-07-14 00:00:00.916 +01:00 [INF] Found 71 employees
+2026-07-14 00:00:00.916 +01:00 [INF] Processing record ID 2200118
+2026-07-14 00:00:00.916 +01:00 [INF] Employee Name → Clocking In & Out (Out)
+2026-07-14 00:00:01.258 +01:00 [INF] Worker running at: "2026-07-14T00:00:01.2586073+01:00"

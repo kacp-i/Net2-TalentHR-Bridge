@@ -1,0 +1,41 @@
+{
+    "success":true,
+    "data":
+    {
+        "total":4,"rows":
+        [
+            {
+                "id":24,
+                "user_id":24,
+                "reports_to_employee_id":null,
+                "photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY",
+                "u_id":24,
+                "first_name":"Stacey",
+                "last_name":"Chapman Rees",
+                "email":"sr@scanmetals.com",
+                "resized_photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY",
+                "division_id":75,
+                "division":"Office",
+                "employment_status_id":1,
+                "employment_status_name":"Full-Time",
+                "department_id":9,"department":"Human Resources",
+                "job_title_id":69,
+                "job_title":"Office Administrator",
+                "location_id":38,
+                "location":"Willenhall",
+                "is_owner":1,
+                "termination_date":null,
+                "hire_date":"2024-10-21",
+                "linked_in_url":null,
+                "work_phone":null,
+                "is_future_rehire":false,
+                "active_cycle":9,
+                "time_off_requests":[],
+                "user_role":
+                {
+                    "id":1,
+                    "slug":"company-administrator",
+                    "name":"Company Administrator"
+                }
+            },
+            {"id":28,"user_id":28,"reports_to_employee_id":24,"photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","u_id":28,"first_name":"Kacper","last_name":"Popis","email":"kp@scanmetals.com","resized_photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","division_id":75,"division":"Office","employment_status_id":1,"employment_status_name":"Full-Time","department_id":9,"department":"Human Resources","job_title_id":null,"job_title":null,"location_id":38,"location":"Willenhall","is_owner":0,"termination_date":null,"hire_date":"2025-08-18","linked_in_url":null,"work_phone":null,"is_future_rehire":false,"active_cycle":14,"time_off_requests":[],"user_role":{"id":1,"slug":"company-administrator","name":"Company Administrator"}},{"id":31,"user_id":31,"reports_to_employee_id":24,"photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","u_id":31,"first_name":"Testy","last_name":"Test","email":"kp+test@scanmetals.com","resized_photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","division_id":75,"division":"Office","employment_status_id":65,"employment_status_name":"Intern","department_id":9,"department":"Human Resources","job_title_id":null,"job_title":null,"location_id":38,"location":"Willenhall","is_owner":0,"termination_date":null,"hire_date":"2026-06-19","linked_in_url":null,"work_phone":null,"is_future_rehire":false,"active_cycle":17,"time_off_requests":[],"user_role":{"id":5,"slug":"picker","name":"Picker"}},{"id":29,"user_id":29,"reports_to_employee_id":24,"photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","u_id":29,"first_name":"Kieron","last_name":"Walsh","email":"kaw@scanmetals.com","resized_photo_url":"https:\/\/cdn.talenthr.io\/public-assets\/people\/default-avatar.png?Expires=1782303639&Signature=qp5qdOGWM40XGG1u9jLnSldWFiPvmUq5Z0cgHXB7O3rkfkoja9HU0iHtTY90DEmHIKs1uge03plW36fMeoIMVDkc3WZlizCxoft7WPtLvUGdWXOyMm4KXqsXa-K1Ne2iwa2ifzgjWjyVGHHtX3u~VQE0xC8iWQRBhgUVmVshz~qzue2CxRBxBCIRsxl5~HAIo7Khc5sFYVV~BNtc-fH7Lhfa-AgY4baF24-EdfhE3FjeF3mP3BRBNNvty~C75ePOmKO8c0tAoNUOj9a~5JIG7slVddhPKLM3SGN0qIeVPUpmNxm1eCJQ-gE4A8hqC6Zk2Jg1O9LFucms6DVXncHmeg__&Key-Pair-Id=K2TMWED42S45IY","division_id":75,"division":"Office","employment_status_id":1,"employment_status_name":"Full-Time","department_id":74,"department":"Compliance","job_title_id":42,"job_title":"Document Controller\/Compliance Administrator","location_id":38,"location":"Willenhall","is_owner":0,"termination_date":null,"hire_date":"2024-08-20","linked_in_url":null,"work_phone":null,"is_future_rehire":false,"active_cycle":15,"time_off_requests":[],"user_role":{"id":5,"slug":"picker","name":"Picker"}}]}}

@@ -1,0 +1,360 @@
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\appsettings.Development.json
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\appsettings.json
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.exe
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.deps.json
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.runtimeconfig.json
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.pdb
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Dapper.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Bcl.Cryptography.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Diagnostics.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Console.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Options.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Primitives.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Logging.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Protocols.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.SqlServer.Server.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Extensions.Hosting.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Extensions.Logging.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Sinks.File.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Configuration.ConfigurationManager.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.EventLog.Messages.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.EventLog.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Pkcs.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.ProtectedData.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ServiceProcess.ServiceController.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.csproj.AssemblyReference.cache
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.AssemblyInfoInputs.cache
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.AssemblyInfo.cs
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.csproj.CoreCompileInputs.cache
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-Tal.7E014C61.Up2Date
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\refint\NET2-TalentHR-Bridge.dll
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.pdb
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.genruntimeconfig.cache
+C:\Users\kp\OneDrive - Scanmetals\2.6 IT & Security - 2.6.1 IT & Security Documents\2.6.1.05 Visual Studio Projects\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\ref\NET2-TalentHR-Bridge.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\appsettings.Development.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\appsettings.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\dir.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.exe
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.deps.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.runtimeconfig.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\NET2-TalentHR-Bridge.pdb
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Dapper.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Bcl.Cryptography.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Caching.Memory.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Binder.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.Json.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.DependencyInjection.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Diagnostics.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Http.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Configuration.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Console.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.Debug.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.EventLog.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Logging.EventSource.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Options.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Extensions.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Abstractions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Logging.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Protocols.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.IdentityModel.Tokens.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.SqlServer.Server.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Extensions.Hosting.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Extensions.Logging.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Serilog.Sinks.File.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Configuration.ConfigurationManager.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.EventLog.Messages.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.EventLog.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IdentityModel.Tokens.Jwt.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Pkcs.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.ProtectedData.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ServiceProcess.ServiceController.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\de\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\es\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\it\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Data.SqlClient.SNI.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.CSharp.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.VisualBasic.Core.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.VisualBasic.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Win32.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.Win32.Registry.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.AppContext.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Buffers.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Collections.Concurrent.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Collections.Immutable.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Collections.NonGeneric.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Collections.Specialized.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Collections.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.Annotations.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.DataAnnotations.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.EventBasedAsync.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.TypeConverter.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ComponentModel.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Configuration.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Console.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Core.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Data.Common.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Data.DataSetExtensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Data.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.Contracts.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.Debug.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.DiagnosticSource.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.FileVersionInfo.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.Process.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.StackTrace.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.TextWriterTraceListener.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.Tools.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.TraceSource.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Diagnostics.Tracing.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Drawing.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Drawing.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Dynamic.Runtime.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Formats.Asn1.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Formats.Tar.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Globalization.Calendars.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Globalization.Extensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Globalization.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Compression.Brotli.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Compression.FileSystem.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Compression.ZipFile.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Compression.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.FileSystem.AccessControl.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.FileSystem.DriveInfo.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.FileSystem.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.FileSystem.Watcher.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.FileSystem.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.IsolatedStorage.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.MemoryMappedFiles.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Pipelines.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Pipes.AccessControl.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Pipes.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.UnmanagedMemoryStream.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Linq.AsyncEnumerable.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Linq.Expressions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Linq.Parallel.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Linq.Queryable.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Linq.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Memory.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Http.Json.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Http.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.HttpListener.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Mail.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.NameResolution.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.NetworkInformation.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Ping.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Quic.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Requests.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Security.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.ServerSentEvents.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.ServicePoint.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.Sockets.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.WebClient.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.WebHeaderCollection.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.WebProxy.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.WebSockets.Client.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.WebSockets.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Net.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Numerics.Vectors.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Numerics.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ObjectModel.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Private.CoreLib.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Private.DataContractSerialization.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Private.Uri.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Private.Xml.Linq.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Private.Xml.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.DispatchProxy.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Emit.ILGeneration.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Emit.Lightweight.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Emit.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Extensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Metadata.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.TypeExtensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Reflection.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Resources.Reader.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Resources.ResourceManager.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Resources.Writer.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.CompilerServices.Unsafe.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.CompilerServices.VisualC.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Extensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Handles.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.InteropServices.JavaScript.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.InteropServices.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Intrinsics.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Loader.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Numerics.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Serialization.Formatters.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Serialization.Json.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Serialization.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Serialization.Xml.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.Serialization.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Runtime.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.AccessControl.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Claims.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Algorithms.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Cng.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Csp.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Encoding.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.OpenSsl.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.Primitives.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.X509Certificates.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Cryptography.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Principal.Windows.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.Principal.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.SecureString.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Security.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ServiceModel.Web.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ServiceProcess.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.Encoding.CodePages.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.Encoding.Extensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.Encoding.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.Encodings.Web.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.Json.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Text.RegularExpressions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.AccessControl.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Channels.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Overlapped.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Tasks.Dataflow.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Tasks.Extensions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Tasks.Parallel.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Tasks.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Thread.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.ThreadPool.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.Timer.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Threading.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Transactions.Local.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Transactions.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.ValueTuple.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Web.HttpUtility.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Web.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Windows.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.Linq.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.ReaderWriter.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.Serialization.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.XDocument.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.XPath.XDocument.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.XPath.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.XmlDocument.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.XmlSerializer.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.Xml.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\WindowsBase.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\mscorlib.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\netstandard.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\System.IO.Compression.Native.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\clretwrc.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\clrgc.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\clrgcexp.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\clrjit.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\coreclr.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\createdump.exe
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\hostfxr.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\hostpolicy.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\mscordaccore.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\mscordbi.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\mscorrc.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\msquic.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.csproj.AssemblyReference.cache
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.AssemblyInfoInputs.cache
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.AssemblyInfo.cs
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.csproj.CoreCompileInputs.cache
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.sourcelink.json
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-Tal.7E014C61.Up2Date
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\refint\NET2-TalentHR-Bridge.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.pdb
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\NET2-TalentHR-Bridge.genruntimeconfig.cache
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\obj\Release\net10.0\win-x64\ref\NET2-TalentHR-Bridge.dll
+C:\Dev\Net2 to Talent HR\NET2-TalentHR-Bridge\bin\Release\net10.0\win-x64\mscordaccore_amd64_amd64_10.0.1026.32716.dll
